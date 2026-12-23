@@ -43,6 +43,7 @@ factech-qa-assignment/
 
 ```powershell
 npm install
+npx playwright install
 ```
 
 ## Web UI Automation (Playwright)
