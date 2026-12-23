@@ -58,7 +58,6 @@ npx playwright test
 ## Mobile App Automation (Appium + WebdriverIO)
 
 - **Target:** Android 14.0 (`emulator-5554` / `Medium_Phone_API_34`, Google APIs, `x86_64`) with `Android.SauceLabs.Mobile.Sample.app.apk` from [Sauce Labs Sample App Releases](https://github.com/saucelabs/sample-app-mobile/releases)
-- **Android 17 note:** Android 17 (API 37) hit a system ANR during setup, so API 34 was used.
 - **iOS reference:** `mobile/config/wdio.ios.conf.js` is included as a reference profile (XCUITest execution requires macOS + Xcode).
 - **Run commands:**
 
