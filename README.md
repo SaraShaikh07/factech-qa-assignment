@@ -37,6 +37,7 @@ factech-qa-assignment/
 │   └── purchase.spec.js
 ├── playwright.config.js
 └── package.json
+```
 ## Setup
 
 ```powershell
