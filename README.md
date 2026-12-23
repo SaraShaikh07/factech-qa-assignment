@@ -6,6 +6,10 @@ Modular test automation framework built with **Playwright (JavaScript, POM)** fo
 
 ```text
 factech-qa-assignment/
+├── .github/
+│   └── workflows/
+│       └── playwright.yml
+├── apps/                        # Local APK ignored via .gitignore (not committed)
 ├── docs/
 │   └── manual_test_cases.xlsx
 ├── mobile/
@@ -33,8 +37,6 @@ factech-qa-assignment/
 │   └── purchase.spec.js
 ├── playwright.config.js
 └── package.json
-```
-
 ## Setup
 
 ```powershell
